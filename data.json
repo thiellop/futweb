@@ -1,0 +1,133 @@
+[
+{
+    "nome":"Atlético-MG",
+    "descricao": "Historia do clube atletico mg",
+    "anofundacao": 1908,
+    "link": "https://atletico.com.br/" 
+},
+
+{
+   "nome":"Bahia",
+    "descricao": "Historia do clube bahia",
+    "anofundacao": 1931,
+    "link": "https://esporteclubebahia.com.br/" 
+},
+
+{
+    "nome":"Botafogo",
+    "descricao": "Historia do clube Botafogo",
+    "anofundacao": 1902,
+    "link": "https://www.botafogo.com.br/" 
+},
+
+{
+    "nome":"Corinthians",
+    "descricao": "Historia do clube Corinthians",
+    "anofundacao": 1910,
+    "link": "https://www.corinthians.com.br/" 
+},  
+{
+    "nome":"Fluminense",
+    "descricao": "Historia do clube Fluminense",
+    "anofundacao": 1902,
+    "link": "https://www.fluminense.com.br/" 
+},
+{
+    "nome":"Grêmio",
+    "descricao": "Historia do clube Grêmio",
+    "anofundacao": 1903,
+    "link": "https://www.gremio.com.br/" 
+},
+{
+    "nome":"Palmeiras",
+    "descricao": "Historia do clube Palmeiras",
+    "anofundacao": 1914,
+    "link": "https://www.palmeiras.com.br/" 
+},
+{
+    "nome":"Santos",
+    "descricao": "Historia do clube Santos",
+    "anofundacao": 1912,
+    "link": "https://www.santos.com.br/" 
+},
+{
+    "nome":"São Paulo",
+    "descricao": "Historia do clube São Paulo",
+    "anofundacao": 1930,
+    "link": "https://www.saopaulo.com.br/"  
+},
+{
+    "nome":"Sport Recife",
+    "descricao": "Historia do clube Sport Recife",
+    "anofundacao": 1905,
+    "link": "https://www.sportrecife.com.br/" 
+},
+{
+    "nome":"Vasco da Gama",
+    "descricao": "Historia do clube Vasco da Gama",
+    "anofundacao": 1898,
+    "link": "https://www.vasco.com.br/" 
+},
+{
+    "nome":"Vitória",
+    "descricao": "Historia do clube Vitória",
+    "anofundacao": 1899,
+    "link": "https://www.vitoria.com.br/"     
+},
+{
+    "nome":"Cruzeiro",
+    "descricao": "Historia do clube Cruzeiro",
+    "anofundacao": 1921,
+    "link": "https://www.cruzeiro.com.br/" 
+},
+
+{
+    "nome":"Internacional",
+    "descricao": "Historia do clube Internacional",
+    "anofundacao": 1909,
+    "link": "https://www.internacional.com.br/" 
+},
+
+{
+    "nome":"Mirassol",
+    "descricao": "Historia do clube Mirasol",
+    "anofundacao": 1925,
+    "link": "https://www.mirasol.com.br/" 
+},
+
+{
+    "nome": "Juventude",
+    "descricao": "Historia do clube Juventude",
+    "anofundacao": 1913,
+    "link": "https://www.juventude.com.br/" 
+},
+
+{
+    "nome": "Fortaleza",
+    "descricao": "Historia do clube Fortaleza",
+    "anofundacao": 1918,
+    "link": "https://www.fortaleza.com.br/" 
+},
+
+{
+    "nome":"Ceará",
+    "descricao": "Historia do clube Ceará",
+    "anofundacao": 1914,
+    "link": "https://www.ceara.com.br/" 
+},
+
+{
+    "nome":"Bragantino",
+    "descricao": "Historia do clube Bragantino",
+    "anofundacao": 1928,
+    "link": "https://www.bragantino.com.br/" 
+},
+
+{
+    "nome": "Flamengo",
+    "descricao": "Historia do clube Flamengo",
+    "anofundacao": 1895,
+    "link": "https://www.flamengo.com.br/"  
+}
+
+]

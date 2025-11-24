@@ -1,0 +1,172 @@
+@import url('https://fonts.googleapis.com/css2?family=Science+Gothic:wght@100..900&display=swap');
+
+:root {
+    --primary-color: #27c74c; 
+    --secondary-color: #060606; 
+    --tertiary-color: #9aa0a6; 
+    --bg-color: #83e163; 
+    --bg-colorheader: #f0f0f0;
+}
+body {
+    margin: 0;
+    background: var(--bg-color);
+    color: var(--secondary-color);
+    font-family: "Science Gothic", sans-serif;
+}
+header {
+    padding: 1rem 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    position: sticky;
+    top: 0;
+    background: var(--bg-colorheader);
+    z-index: 10;
+    border-bottom: 1px solid var(--secondary-color);
+    gap: 1rem;
+
+}
+
+header h1 {
+    font-size: 1.8rem;
+    margin: 0;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+div input {
+    padding: 0.375rem 0.75rem;
+    border-radius: 3rem;
+    border: 1px solid var(--secondary-color);
+    background: var(--bg-colorheader);
+    font-family: inherit;
+    font-size: 1.0rem;
+    transition: all 0.2s ease;
+    width: 15rem;
+    color: var(--secondary-color);
+    margin-right: .5rem;
+    
+}
+
+body h2 {
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+div input::placeholder{
+    font-size: 1.0rem;
+    font-weight: 500;
+    color: var(--secondary-color);
+
+}
+
+div input:focus{
+    outline: nome;
+    border-color: var(--secondary-color);
+}
+
+#botao-busca {
+    padding: 1rem 2rem;
+    border-radius: 1rem;
+    border: none; 
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: 500;
+    font-size:1rem ;
+    white-space: nowrap;
+    background-color: var(--bg-color);
+    border: 1px solid;
+}
+
+#botao-busca:active {
+    transform: scale(0.98); 
+}
+
+article:hover {
+    transform: scale(1.01); 
+    cursor: pointer; 
+}
+
+article h2 {
+    margin-top: 0; 
+    font-weight: 500; 
+    font-size: 1.6rem;
+    border-bottom: none; 
+    padding-bottom: 0; 
+    margin-bottom: 0.25rem;
+    color: var(--bg-colorheader); 
+    text-shadow:2px 2px #020202;
+  
+     
+}
+
+article p {
+    margin: 0.5rem 0; 
+    line-height: 1.6;
+    font-size: 1rem; 
+    margin-bottom: 0.5rem; 
+    color: var(--secondary-color); 
+}
+
+article a {
+    color: var(--secondary-color); 
+    text-decoration:none; 
+    font-weight: 500; 
+}    
+
+article a:hover {
+    text-decoration: underline; 
+}
+
+footer {
+    background: var(--bg-colorheader); 
+    color: var(--secondary-color); 
+    text-align: center; 
+    padding: 0.1rem 1rem; 
+    margin-top: 2rem; 
+    border-top: 1px solid var(--secondary-color);
+    text-decoration: underline;
+    font-weight: 400;
+}
+
+ul{
+    list-style-type: none;
+}
+
+hr{
+    border: 1px solid;
+    border-color: #060606;
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 1rem; 
+        max-width: 70%; 
+        word-wrap: break-word; 
+    }
+
+    div input, 
+    div input::placeholder {
+        font-size: 1rem; 
+    }
+
+    article h2 { 
+        font-size: 1.3rem; 
+    }
+
+    div { 
+        display: flex; 
+        align-items: center;
+        justify-content: center; 
+        flex-direction: column; 
+        gap: 0.5rem; 
+    }
+
+    footer { 
+        display: none; 
+    }
+
+    button { 
+        margin-top: 1rem; 
+    }
+}
